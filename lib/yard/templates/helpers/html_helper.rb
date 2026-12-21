@@ -25,7 +25,6 @@ module YARD
         :render => {
           :hardbreaks => true,
           :github_pre_lang => true,
-          :escaped_char_spans => true
         }.freeze,
         :extension => {
           :strikethrough => true,
